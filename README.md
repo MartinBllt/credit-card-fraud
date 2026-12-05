@@ -1,3 +1,7 @@
+Credit Card Fraud Detection
+
+A machine learning project that detects fraudulent credit card transactions in a highly imbalanced dataset. Instead of judging models by accuracy, it compares them under a realistic business constraint: a fraud team that can only review a limited number of alerts per day.
+
 Problem : 
 
 Only about 0.17% of transactions are fraudulent. A model that never predicts fraud would be 99.8% accurate and completely useless, so accuracy is not a meaningful metric here.
