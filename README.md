@@ -87,6 +87,7 @@ Tech Stack
 
 Python, pandas, NumPy, scikit-learn, Matplotlib, kagglehub
 
-Author
+Author :
+Martin, MSc Data Science & Business AI student at ESSEC & CentraleSupélec. GitHub : MartinBllt LinkedIn : Martin Ballot
 
-Martin, MSc Data Science & Business AI student at ESSEC & CentraleSupélec GitHub · LinkedIn
+
